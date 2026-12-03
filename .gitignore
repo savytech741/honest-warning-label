@@ -1,0 +1,6 @@
+# competition kit + fetched requirements — not part of the entry
+kit/
+kit.zip
+requirements.json
+# generated output
+entry.txt
